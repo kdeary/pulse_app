@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+		<link rel="stylesheet" type="text/css" href="https://bootswatch.com/5/litera/bootstrap.min.css">
+		<title>PULSE</title>
+		<style type="text/css">
+			.app-container {
+				margin: 2rem;
+				width: calc(100vw - 4rem);
+				height: calc(100vh - 4rem);
+			}
+
+			.nav.nav-tabs {
+				width: 100%;
+			}
+
+			.tab-col {
+				display: flex;
+				flex-flow: row wrap;
+				height: 100%;
+				align-items: stretch;
+			}
+
+			.tab-window {
+				width: 100%;
+				height: 90%;
+				border: 1px solid rgb(221, 221, 221);
+				border-top: none;
+			}
+
+			.tab-content {
+				width: calc(100% - 2rem);
+				height: calc(100% - 2rem);
+				margin: 1rem;
+				overflow: auto;
+			}
+
+			.nav-link {
+				height: calc(100% + 1px);
+				display: flex;
+				align-items: center;
+				font-size: 1.5rem;
+			}
+
+			.logo {
+				height: 48px;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="app-container">
+			<div class="row h-100">
+				<div class="tab-col col-7">
+					<ul class="nav nav-tabs">
+						<li class="nav-item">
+							<a class="nav-link disabled" aria-disabled="true">
+								<img class="logo" src="pulse_logo.png" />
+							</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link active" aria-current="page">Parts</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="#">Link</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="#">Link</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link disabled" aria-disabled="true">Disabled</a>
+						</li>
+					</ul>
+					<div class="tab-window">
+						<div class="tab-content">
+							<div class="table-responsive">
+								<table class="table table-sm table-hover align-middle mb-0">
+									<thead class="">
+										<tr>
+											<th scope="col">ID #</th>
+											<th scope="col">Nomenclature</th>
+											<th scope="col">In Service?</th>
+											<th scope="col">Replace By</th>
+											<th scope="col">ETA to Unit</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<td>AR-0001</td>
+											<td>Hydraulic Pump Assy</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Nov ’25</td>
+											<td>2 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0002</td>
+											<td>Fuel Control Unit</td>
+											<td><span class="badge bg-danger">No</span></td>
+											<td>Now</td>
+											<td>5 days</td>
+										</tr>
+										<tr>
+											<td>AR-0003</td>
+											<td>Main Rotor Blade</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Feb ’26</td>
+											<td>6 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0004</td>
+											<td>Tail Rotor Gearbox</td>
+											<td><span class="badge bg-danger">No</span></td>
+											<td>Now</td>
+											<td>8 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0005</td>
+											<td>Avionics Cooling Fan</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Dec ’25</td>
+											<td>In stock</td>
+										</tr>
+										<tr>
+											<td>AR-0006</td>
+											<td>Starter-Generator</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Jan ’26</td>
+											<td>3 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0007</td>
+											<td>Pitot Tube Assembly</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Oct ’25</td>
+											<td>4 days</td>
+										</tr>
+										<tr>
+											<td>AR-0008</td>
+											<td>Servo Actuator, Pitch</td>
+											<td><span class="badge bg-danger">No</span></td>
+											<td>Now</td>
+											<td>2 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0009</td>
+											<td>Oxygen Regulator</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Mar ’26</td>
+											<td>9 days</td>
+										</tr>
+										<tr>
+											<td>AR-0010</td>
+											<td>Landing Gear Strut (Nose)</td>
+											<td><span class="badge bg-danger">No</span></td>
+											<td>Now</td>
+											<td>6 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0011</td>
+											<td>Brake Pad Set</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Sep ’25</td>
+											<td>3 days</td>
+										</tr>
+										<tr>
+											<td>AR-0012</td>
+											<td>Alternator 28V</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Apr ’26</td>
+											<td>10 days</td>
+										</tr>
+										<tr>
+											<td>AR-0013</td>
+											<td>GPS Antenna L1/L2</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Jan ’26</td>
+											<td>2 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0014</td>
+											<td>VHF Comm Radio</td>
+											<td><span class="badge bg-danger">No</span></td>
+											<td>Now</td>
+											<td>4 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0015</td>
+											<td>Transponder Mode S</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>May ’26</td>
+											<td>12 days</td>
+										</tr>
+										<tr>
+											<td>AR-0016</td>
+											<td>EGI Battery Pack</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Jul ’26</td>
+											<td>5 days</td>
+										</tr>
+										<tr>
+											<td>AR-0017</td>
+											<td>Engine Oil Filter</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Sep ’25</td>
+											<td>In stock</td>
+										</tr>
+										<tr>
+											<td>AR-0018</td>
+											<td>Boost Fuel Pump</td>
+											<td><span class="badge bg-danger">No</span></td>
+											<td>Now</td>
+											<td>3 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0019</td>
+											<td>Avionics Bay Wire Harness</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Nov ’25</td>
+											<td>2 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0020</td>
+											<td>Circuit Breaker 5A</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Aug ’26</td>
+											<td>2 days</td>
+										</tr>
+										<tr>
+											<td>AR-0021</td>
+											<td>Tail Rotor Bearing</td>
+											<td><span class="badge bg-danger">No</span></td>
+											<td>Now</td>
+											<td>6 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0022</td>
+											<td>Hydraulic Seal Kit</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Oct ’25</td>
+											<td>7 days</td>
+										</tr>
+										<tr>
+											<td>AR-0023</td>
+											<td>8&quot; MFD Display Unit</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Mar ’26</td>
+											<td>5 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0024</td>
+											<td>Engine FADEC Module</td>
+											<td><span class="badge bg-danger">No</span></td>
+											<td>Now</td>
+											<td>9 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0025</td>
+											<td>EGT Temp Sensor</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Jan ’26</td>
+											<td>8 days</td>
+										</tr>
+										<tr>
+											<td>AR-0026</td>
+											<td>Propeller Governor</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Jun ’26</td>
+											<td>4 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0027</td>
+											<td>Fuel Nozzle Set</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Dec ’25</td>
+											<td>11 days</td>
+										</tr>
+										<tr>
+											<td>AR-0028</td>
+											<td>Flight Data Recorder SSD</td>
+											<td><span class="badge bg-danger">No</span></td>
+											<td>Now</td>
+											<td>10 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0029</td>
+											<td>Intake Air Filter</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Sep ’25</td>
+											<td>3 days</td>
+										</tr>
+										<tr>
+											<td>AR-0030</td>
+											<td>Pressure Transducer 0–3000 psi</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Feb ’26</td>
+											<td>2 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0031</td>
+											<td>Main Gearbox Torque Sensor</td>
+											<td><span class="badge bg-danger">No</span></td>
+											<td>Now</td>
+											<td>8 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0032</td>
+											<td>Anti-Ice Valve</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Nov ’25</td>
+											<td>12 days</td>
+										</tr>
+										<tr>
+											<td>AR-0033</td>
+											<td>Wing Tip De-ice Boot</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Apr ’26</td>
+											<td>5 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0034</td>
+											<td>Battery 24V Ni-Cd</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Oct ’25</td>
+											<td>In stock</td>
+										</tr>
+										<tr>
+											<td>AR-0035</td>
+											<td>Cargo Door Actuator</td>
+											<td><span class="badge bg-danger">No</span></td>
+											<td>Now</td>
+											<td>7 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0036</td>
+											<td>Fuel Return Hose Assy</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Dec ’25</td>
+											<td>6 days</td>
+										</tr>
+										<tr>
+											<td>AR-0037</td>
+											<td>Oil Pan Gasket</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Aug ’26</td>
+											<td>2 days</td>
+										</tr>
+										<tr>
+											<td>AR-0038</td>
+											<td>ECU Cooling Plate</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Jan ’26</td>
+											<td>3 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0039</td>
+											<td>Radar Altimeter Antenna</td>
+											<td><span class="badge bg-danger">No</span></td>
+											<td>Now</td>
+											<td>9 wks</td>
+										</tr>
+										<tr>
+											<td>AR-0040</td>
+											<td>Windscreen Wiper Motor</td>
+											<td><span class="badge bg-success">Yes</span></td>
+											<td>Nov ’25</td>
+											<td>8 days</td>
+										</tr>
+									</tbody>
+								</table>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="tab-col col-5">
+					<ul class="nav nav-tabs">
+						<li class="nav-item">
+							<a class="nav-link active" aria-current="page">AR-0001</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="#">AR-0002</a>
+						</li>
+					</ul>
+					<div class="tab-window">
+						<div class="tab-content">
+							<img
+								src="https://placehold.co/640x360?text=Hydraulic+Pump+Assy"
+								alt="Illustrative image of Hydraulic Pump Assembly"
+								class="rounded border w-50 d-block mx-auto"
+							/>
+							<hr />
+							<div class="d-flex gap-3 w-100">
+								<div class="flex-grow-1">
+									<div class="d-flex justify-content-between align-items-start">
+										<div class="w-50">
+											<h5 class="mb-1">Hydraulic Pump Assy <span class="text-muted">· AR-0001</span></h5>
+											<div class="small text-muted">
+												P/N: HP-4512A &nbsp;|&nbsp; NSN: 4320-01-987-1234 &nbsp;|&nbsp; System: Hydraulic Power (Primary Flight Controls)
+											</div>
+										</div>
+										<div class="text-end">
+											<span class="badge bg-success">In Service</span>
+											<div class="small">Replace By: <strong>Nov ’25</strong></div>
+											<div class="small">ETA to Unit: <strong>2 wks</strong></div>
+										</div>
+									</div>
+
+									<hr class="my-3">
+
+									<div class="row g-3 w-100">
+										<div class="col-md-6">
+											<h6 class="mb-1">At-a-Glance</h6>
+											<ul class="list-unstyled small mb-0">
+												<li><strong>Platforms:</strong> UH-60A/L/M, CH-47D/F</li>
+												<li><strong>Status:</strong> Serviceable (bench-tested 80 hrs ago)</li>
+												<li><strong>Condition Code:</strong> A — Fully Mission Capable</li>
+												<li><strong>Service Life Cap:</strong> 3,200 hrs (2,450 used / 750 remaining)</li>
+												<li><strong>Last Install:</strong> 14 Jul ’25 · Hrs since: 180</li>
+											</ul>
+										</div>
+										<div class="col-md-6">
+											<h6 class="mb-1">Key Specs</h6>
+											<div class="table-responsive">
+												<table class="table table-sm table-bordered mb-0 small">
+													<tbody>
+														<tr><th class="w-50">Rated Flow</th><td>18 gpm @ 3,000 psi</td></tr>
+														<tr><th>Relief Setting</th><td>3,100 ± 50 psi</td></tr>
+														<tr><th>Operating Temp</th><td>−40 °C to +120 °C</td></tr>
+														<tr><th>Weight</th><td>10.4 kg (22.9 lb)</td></tr>
+														<tr><th>Dimensions</th><td>240 × 165 × 140 mm</td></tr>
+														<tr><th>Materials</th><td>7075-T6 housing, nitrile seals</td></tr>
+													</tbody>
+												</table>
+											</div>
+										</div>
+
+										<div class="col-md-6">
+											<h6 class="mb-1">Predictive Insights</h6>
+											<ul class="small mb-0">
+												<li><strong>Lead-time forecast:</strong> 13–17 days (P95)</li>
+												<li><strong>MTU (to unserviceable):</strong> ~7.5 months (usage/env profile)</li>
+												<li><strong>Risk drivers:</strong> sand ingestion, high-cycle sorties, seal wear index ↑</li>
+												<li><strong>Action:</strong> Pre-stage 1× replacement NLT <strong>30 Sep ’25</strong>.</li>
+											</ul>
+										</div>
+
+										<div class="col-md-6">
+											<h6 class="mb-1">Maintenance Notes</h6>
+											<ul class="small mb-0">
+												<li>Recent faults: none; prior low-pressure transient cleared after filter change.</li>
+												<li>Tools: torque wrench 0–150 ft-lb, safety-wire pliers, seal driver kit.</li>
+												<li>Install time: ~1.8 hrs (2-person).</li>
+												<li>Lubricant: MIL-PRF-83282 (verify IETM step).</li>
+											</ul>
+										</div>
+
+										<div class="col-12">
+											<h6 class="mb-1">Supply & Cross-Refs</h6>
+											<div class="table-responsive">
+												<table class="table table-sm table-bordered mb-0 small">
+													<thead class="table-light">
+														<tr>
+															<th>P/N</th><th>NSN</th><th>Alt/Compat</th><th>Condition</th><th>Source</th>
+														</tr>
+													</thead>
+													<tbody>
+														<tr><td>HP-4512A</td><td>4320-01-987-1234</td><td>Primary</td><td>New</td><td>Vendor A</td></tr>
+														<tr><td>HP-4512B</td><td>4320-01-987-5678</td><td>Form/Fit/Func</td><td>Overhauled</td><td>Depot East</td></tr>
+														<tr><td>HP-4512A-ML</td><td>4320-01-987-9012</td><td>Metallic seals</td><td>New</td><td>Vendor B</td></tr>
+													</tbody>
+												</table>
+											</div>
+										</div>
+
+										<div class="col-md-6">
+											<h6 class="mb-1">Compliance</h6>
+											<ul class="small mb-0">
+												<li>Tech pubs: <em>TM 1-1520-237-23-2</em> §29-10; <em>TM 55-1500-204-23-1</em></li>
+												<li>Hazmat: None (oils drained prior to ship)</li>
+												<li>QA: Hydrostatic proof @ 3,600 psi; ATR: <code>ATR-A15198</code></li>
+											</ul>
+										</div>
+
+										<div class="col-md-6">
+											<h6 class="mb-1">Traceability</h6>
+											<ul class="small mb-0">
+												<li>Serial: <code>HPA-25-0814-073</code> · Lot: <code>L5-JUL25-04</code></li>
+												<li>Warranty: 24 mo / 1,000 hrs — exp. <strong>Jul ’27</strong></li>
+												<li>Custody: SSSC-Bn → AVN Co PLL (bin A-03-07)</li>
+											</ul>
+										</div>
+
+										<div class="col-12 mb-2">
+											<div class="d-flex justify-content-between align-items-center mt-2">
+												<a href="#" class="btn btn-outline-primary btn-sm">Open in GCSS-Army</a>
+												<div class="small text-muted">Last updated: 28 Aug ’25 09:10 EDT</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>
